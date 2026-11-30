@@ -1,11 +1,9 @@
-#Completed court cases
-Criminal cases Records
-Divorce records
-Succession cases Records
-corruption cases 
-Defamation cases
-Out of court settlements
-Patent disputes
-Ip cases
-Law Journals
-Memoirs
+Title: Harvard Law Review
+Publisher: Harvard Law Review Association
+ISSN: 0017-81563279
+Frequency: 8 issues per year
+Holdings: v.1 (1887/88) to present
+Format: Print, Microform, Digital (HeinOnline)
+Call Number: K3 .H3
+Status: Available
+Copies: 2
