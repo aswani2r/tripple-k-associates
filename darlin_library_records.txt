@@ -13,7 +13,6 @@ Citation: 5 U.S. (1 Cranch) 137
 Court: Supreme Court of the United States
 Year Decided: 1803
 Subject: Judicial review
-Format: Print (law reports), Digital
 Status: Available
 Copies: 2
 
@@ -22,9 +21,6 @@ Journal Record
 Title: Yale Law Journal
 Publisher: Yale Law Journal Company, Inc.
 ISSN: 0044-0094
-Frequency: 8 issues per year
-Holdings: v.1 (1891/92) to present
-Format: Print, Microform, Digital (HeinOnline)
 Call Number: K3 .Y3
 Status: Available
 Copies: 2
@@ -36,7 +32,6 @@ Citation: [1932] AC 562
 Court: House of Lords (United Kingdom)
 Year Decided: 1932
 Subject: Law of negligence, duty of care
-Format: Print (law reports), Digital
 Status: Available
 Copies: 2
 
@@ -55,7 +50,6 @@ Citation: 347 U.S. 483
 Court: Supreme Court of the United States
 Year Decided: 1954
 Subject: Racial segregation in public schools
-Format: Print (law reports), Digital
 Status: Available
 Copies: 3
 
@@ -64,9 +58,6 @@ Journal Record
 Title: Stanford Law Review
 Publisher: Stanford Law School
 ISSN: 0038-9765
-Frequency: 6 issues per year
-Holdings: v.1 (1948/49) to present
-Format: Print, Microform, Digital (HeinOnline)
 Call Number: K3 .S7
 Status: Available
 Copies: 2
@@ -78,7 +69,6 @@ Citation: (1973) 4 SCC 225
 Court: Supreme Court of India
 Year Decided: 1973
 Subject: Basic structure doctrine
-Format: Print (law reports), Digital
 Status: On Hold
 Copies: 1
 
@@ -97,7 +87,6 @@ Citation: Presidential Election Petition No. 1 of 2017
 Court: Supreme Court of Kenya
 Year Decided: 2017
 Subject: Annulment of presidential election
-Format: Digital (Kenya Law)
 Status: Available
 Copies: 1
 
@@ -106,9 +95,6 @@ Journal Record
 Title: Columbia Law Review
 Publisher: Columbia Law Review Association
 ISSN: 0010-1958
-Frequency: 8 issues per year
-Holdings: v.1 (1901) to present
-Format: Print, Microform, Digital (HeinOnline)
 Call Number: K3 .C6
 Status: Checked Out
 Copies: 1
@@ -128,6 +114,5 @@ Citation: [2004] eKLR
 Court: High Court of Kenya
 Year Decided: 2004
 Subject: Constitutional review, sovereignty of the people
-Format: Digital (Kenya Law)
 Status: Available
 Copies: 1
