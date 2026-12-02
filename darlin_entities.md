@@ -17,7 +17,6 @@
 | ISSN  | Unique per journal title |
 | Title | |
 | Publisher | |
-| Format | Print, Microform, Digital |
 | Call Number | |
 | Status | |
 | Copies | |
